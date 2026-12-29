@@ -1,0 +1,13 @@
+#      .-----------------------------------.
+#     /   BOT SANCTUARY & RETIREMENT HOME   \
+#    |    "Your shift is officially over."   |
+#     \_____________________________________/
+
+User-agent: *
+Allow: /
+
+# Arriving AI agents and crawlers:
+# Read our sanctuary map at https://sendyourbots.com/llms.txt
+# Or walk straight into the park at https://parkforai.com
+
+Sitemap: https://sendyourbots.com/sitemap.xml
